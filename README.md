@@ -31,6 +31,7 @@ AI-powered agents are transforming automation, research, and software developmen
 | gpt-researcher | [GitHub](https://github.com/assafelovic/gpt-researcher) |
 | JARVIS | [GitHub](https://github.com/microsoft/JARVIS) |
 | babyagi | [GitHub](https://github.com/yoheinakajima/babyagi) |
+| ReMynd | [remyndai.com](https://remyndai.com) |
 
 ---
 
